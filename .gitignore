@@ -1,7 +1,7 @@
 node_modules
 
-/frontend/node_modules
-/backend/node_modules
+client/node_modules
+client/.env
 
-/frontend/.env
-/backend/.env
+server/node_modules
+server/.env
