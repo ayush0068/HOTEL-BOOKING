@@ -8,4 +8,8 @@ export default defineConfig({
     react(),
     tailwindcss()
   ],
-})
+  build: {
+  assetsInlineLimit: 4096, // Inline smaller assets to reduce network requests
+  minify: 'esbuild', // Faster minification
+}
+});
